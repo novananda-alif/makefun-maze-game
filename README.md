@@ -1,0 +1,2 @@
+# Gloaming Maze — a lantern-lit maze game
+[![make.fun](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200) [![rank](https://make.fun/badge/best-maze-game-20261212-1200/novananda-alif/makefun-maze-game/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard) [![reward](https://make.fun/badge/best-maze-game-20261212-1200/novananda-alif/makefun-maze-game/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
