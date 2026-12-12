@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gloaming Maze</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="hud">
+    <div class="brand">GLOAMING&nbsp;MAZE</div>
+    <div class="stat"><span class="label">Level</span><span id="hud-level">1</span></div>
+    <div class="stat"><span class="label">Time</span><span id="hud-time">0:00</span></div>
+    <div class="stat"><span class="label">Moves</span><span id="hud-moves">0</span></div>
+    <div class="stat"><span class="label">Keys</span><span id="hud-keys">0</span></div>
+    <div class="stat"><span class="label">Score</span><span id="hud-score">0</span></div>
+    <div class="stat wide"><span class="label">Map</span>
+      <span id="hud-mapbar"><span id="hud-mapfill"></span></span><span id="hud-map">0%</span>
+    </div>
+  </header>
+  <div id="board-wrap">
+    <canvas id="board" width="960" height="640"></canvas>
+    <section id="overlay"></section>
+  </div>
+  <footer id="help">
+    <span><b>WASD / arrows</b> walk</span>
+    <span><b>Shift</b> hurry</span>
+    <span><b>Space</b> drop a breadcrumb</span>
+    <span><b>F</b> flare the lantern</span>
+    <span><b>R</b> restart level</span>
+    <span><b>Click / tap</b> walk toward a tile</span>
+  </footer>
+</main>
+<script src="src/rng.js"></script>
+<script src="src/maze.js"></script>
+<script src="src/state.js"></script>
+<script src="src/render.js"></script>
+<script src="src/input.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
